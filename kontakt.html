@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakta oss – beställning och rådgivning | Bolagdirekt.se</title>
+  <meta name="description" content="Beställ lagerbolag, begär offert på snabbavveckling eller boka kostnadsfri rådgivning. Vi återkopplar inom en timme under kontorstid.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c1a2a'/%3E%3Ctext x='16' y='22' font-family='Georgia' font-size='17' fill='%23e6d3a8' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+  <header class="site-header scrolled">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Bolagdirekt<span class="dot">.</span><span class="tld">se</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Öppna meny">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Huvudmeny">
+        <a href="lagerbolag.html">Lagerbolag</a>
+        <a href="snabbavveckling.html">Snabbavveckling</a>
+        <a href="index.html#priser">Priser</a>
+        <a href="index.html#fragor">Vanliga frågor</a>
+        <a href="kontakt.html" aria-current="page">Kontakt</a>
+        <a href="#bestall" class="btn btn-gold">Beställ bolag</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Brödsmulor">
+          <a href="index.html">Hem</a><span class="sep">/</span><span>Kontakt</span>
+        </nav>
+        <span class="eyebrow">Kontakt</span>
+        <h1>Berätta vad du behöver – vi hör av oss inom en timme</h1>
+        <p class="lead">Beställ ett lagerbolag, begär en offert på snabbavveckling eller boka ett kostnadsfritt rådgivningssamtal. Under kontorstid återkopplar vi normalt inom en timme.</p>
+      </div>
+    </section>
+
+    <section id="bestall">
+      <div class="container contact-grid">
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="form-success" id="form-success" role="status">
+            Tack för din förfrågan! Vi återkommer till dig inom en timme under kontorstid.
+          </div>
+
+          <div class="form-group">
+            <label for="arende">Vad gäller ditt ärende?</label>
+            <select id="arende" name="arende" required>
+              <option value="lagerbolag">Beställa lagerbolag</option>
+              <option value="snabbavveckling">Offert på snabbavveckling</option>
+              <option value="andringar">Bolagsändringar</option>
+              <option value="radgivning">Kostnadsfri rådgivning</option>
+              <option value="annat">Annat</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="namn">Namn</label>
+              <input type="text" id="namn" name="namn" autocomplete="name" required>
+            </div>
+            <div class="form-group">
+              <label for="foretag">Företag <span style="font-weight: 400; color: var(--muted);">(valfritt)</span></label>
+              <input type="text" id="foretag" name="foretag" autocomplete="organization">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="epost">E-post</label>
+              <input type="email" id="epost" name="epost" autocomplete="email" required>
+            </div>
+            <div class="form-group">
+              <label for="telefon">Telefon</label>
+              <input type="tel" id="telefon" name="telefon" autocomplete="tel" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="meddelande">Meddelande</label>
+            <textarea id="meddelande" name="meddelande" placeholder="Berätta kort om vad du behöver hjälp med – till exempel önskat bolagsnamn eller när du vill komma igång." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-gold" style="width: 100%;">Skicka förfrågan <span class="arrow">→</span></button>
+          <p style="margin-top: 1rem; font-size: 0.85rem; color: var(--muted);">Genom att skicka formuläret godkänner du att vi behandlar dina uppgifter för att hantera din förfrågan.</p>
+        </form>
+
+        <aside class="contact-aside">
+          <div class="info-card reveal reveal-d1">
+            <h3>Nå oss direkt</h3>
+            <div class="contact-item" style="display: grid; gap: 0.1rem; margin-bottom: 1rem;">
+              <span style="font-size: 0.82rem; color: var(--muted);">Telefon</span>
+              <a href="tel:+46101234567" style="font-weight: 600; color: var(--ink); font-size: 1.15rem;">010-123 45 67</a>
+            </div>
+            <div class="contact-item" style="display: grid; gap: 0.1rem; margin-bottom: 1rem;">
+              <span style="font-size: 0.82rem; color: var(--muted);">E-post</span>
+              <a href="mailto:info@bolagdirekt.se" style="font-weight: 600; color: var(--ink); font-size: 1.05rem;">info@bolagdirekt.se</a>
+            </div>
+            <div class="contact-item" style="display: grid; gap: 0.1rem;">
+              <span style="font-size: 0.82rem; color: var(--muted);">Postadress</span>
+              <strong style="color: var(--ink);">Bolagdirekt Sverige AB<br>Storgatan 1, 111 22 Stockholm</strong>
+            </div>
+          </div>
+
+          <div class="info-card reveal reveal-d2">
+            <h3>Öppettider</h3>
+            <table class="hours-table">
+              <tr><td>Måndag–torsdag</td><td>08.00–17.00</td></tr>
+              <tr><td>Fredag</td><td>08.00–16.00</td></tr>
+              <tr><td>Lördag–söndag</td><td>Stängt</td></tr>
+            </table>
+            <p style="margin-top: 1.2rem; font-size: 0.9rem; color: var(--muted);">Beställningar som kommer in före kl. 12 hanteras normalt samma dag.</p>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="logo">Bolagdirekt<span class="dot">.</span><span class="tld">se</span></a>
+          <p>Vi gör det enkelt att starta, förändra och avveckla aktiebolag. Fast pris, personlig service och leverans utan väntetider.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Tjänster</h4>
+          <ul>
+            <li><a href="lagerbolag.html">Lagerbolag</a></li>
+            <li><a href="snabbavveckling.html">Snabbavveckling</a></li>
+            <li><a href="index.html#tjanster">Bolagsändringar</a></li>
+            <li><a href="kontakt.html">Rådgivning</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Företaget</h4>
+          <ul>
+            <li><a href="index.html#om-oss">Om oss</a></li>
+            <li><a href="index.html#priser">Priser</a></li>
+            <li><a href="index.html#fragor">Vanliga frågor</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kontakt</h4>
+          <div class="contact-item"><span>Telefon</span><a href="tel:+46101234567">010-123 45 67</a></div>
+          <div class="contact-item"><span>E-post</span><a href="mailto:info@bolagdirekt.se">info@bolagdirekt.se</a></div>
+          <div class="contact-item"><span>Öppettider</span><strong>Vardagar 08–17</strong></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Bolagdirekt Sverige AB · Org.nr 559XXX-XXXX</span>
+        <span>Integritetspolicy · Allmänna villkor</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
